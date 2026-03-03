@@ -10,10 +10,8 @@ import { ToastContainer, Bounce, toast } from 'react-toastify'
 import AdminBooks from './admin/pages/AdminBooks'
 import AdminDashboard from './admin/pages/AdminDashboard'
 import AdminSettings from './admin/pages/AdminSettings'
-import paymentSuccess from './components/paymentSuccess'
-import PaymentSuccess from './components/paymentSuccess'
-import PaymentFailure from './components/paymentFailure'
-
+import PaymentSuccess from "./components/PaymentSuccess";
+import PaymentFailure from "./components/PaymentFailure";
 
 
 

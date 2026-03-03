@@ -1,9 +1,9 @@
 import React from 'react'
 
-const PaymentSuccess = () => {
+const paymentSuccess = () => {
   return (
     <div>Payment Success</div>
   )
 }
 
-export default PaymentSuccess
+export default paymentSuccess
